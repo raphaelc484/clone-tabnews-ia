@@ -1,2 +1,8 @@
 # clone-tabnews-ia
-Implementação do https://tabnews.com.br para o https://curso.dev utilziando agentes de IA
+
+Site simples de lista de nomes feito com Next.js.
+
+```bash
+npm install
+npm run dev
+```

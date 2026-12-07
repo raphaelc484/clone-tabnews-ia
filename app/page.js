@@ -9,7 +9,7 @@ export default async function Home() {
     <main className={styles.main}>
       <ConfettiAnimation />
 
-      <h1 className={styles.title}>Página quebrada de propósito</h1>
+      <h1 className={styles.title}>Em construção</h1>
 
       {totalContents !== null && (
         <p className={styles.stats}>
